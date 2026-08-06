@@ -1,24 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>My First Webpage</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven Cafe</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <h1>Welcome to My Webpage</h1>
+<header>
+    <h1>Brew Haven Cafe ☕</h1>
+</header>
 
-  <p>This is my first project using HTML, CSS, and JavaScript.</p>
+<section class="hero">
+    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800"
+         alt="Coffee">
 
-  <img src="https://picsum.photos/300" alt="Sample Image">
+    <h2>Freshly Brewed Happiness</h2>
 
-  <p>Visit <a href="https://www.google.com" target="_blank">Google</a></p>
+    <p>
+        Welcome to Brew Haven Cafe! We serve freshly brewed coffee,
+        delicious desserts, and a cozy atmosphere for coffee lovers.
+    </p>
+   
+   <a href="#menu">View Our Menu</a>
 
-  <button onclick="showMessage()">Click Me</button>
+   <section id="menu">
+    <h3>Our Menu</h3>
+    <p>Espresso | Cappuccino | Latte | Mocha</p>
+</section>
 
-  <script src="script.js"></script>
+    <br><br>
+
+    <button onclick="showMessage()">
+        Order Now
+    </button>
+</section>
+
+<footer>
+    <p>© 2026 Brew Haven Cafe</p>
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>

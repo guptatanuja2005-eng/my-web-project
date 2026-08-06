@@ -1,3 +1,3 @@
 function showMessage() {
-  alert("Hello! You clicked the button 🎉");
+  alert("☕ Thank you for visiting Brew Haven Cafe!");
 }
